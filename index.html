@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>STMIK Mardira Indonesia</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" href="img/logo.jpg">
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+  <div class="navbar">
+    <div class="logo">STMIK - MI</div>
+    <nav>
+      <ul id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#program">Program Studi</a></li>
+        <li><a href="#ukm">UKM</a></li>
+        <li><a href="#" class="btn-follow">Follow Us</a></li>
+      </ul>
+    </nav>
+    <!-- Hamburger Icon -->
+    <div class="hamburger" id="hamburger">
+      ☰
+    </div>
+  </div>
+</header>
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-container">
+      <div class="hero-left">
+        <img src="img/logo.jpg" alt="Logo STMIK Mardira Indonesia">
+      </div>
+      <div class="hero-right">
+        <h1>STMIK MARDIRA <br><span>INDONESIA</span></h1>
+        <p>Jl. Soekarno Hatta Jl. Leuwi Panjang No.211</p>
+        <p>Kunjungi Situs Resmi Kami</p>
+        <a href="#" class="btn">Klik disini !</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Program Studi -->
+<section id="program" class="program">
+  <h2>Program Studi</h2>
+  <p>Terdapat 4 Program Studi di STMIK Mardira Indonesia, diantaranya:</p>
+  <div class="program-list">
+    <div class="card">
+      <img src="img/ti.jpg" alt="Logo TI"><br><br>
+      <p>Teknik Informatika S1 <br>Teknik Informatika D3</p>
+    </div>
+    <div class="card">
+      <img src="img/ka.png" alt="Logo KA">
+      <p>Komputerisasi Akutansi</p>
+    </div>
+    <div class="card">
+      <img src="img/mi.png" alt="Logo MI">
+      <p>Manajemen Informatika</p>
+    </div>
+  </div>
+</section>
+
+<!-- UKM -->
+<section id="ukm" class="ukm">
+  <h2>Unit Kegiatan Mahasiswa (UKM)</h2>
+  <p>Berbagai UKM di STMIK Mardira Indonesia yang dapat diikuti mahasiswa:</p>
+  <div class="program-list">
+    <div class="card">
+      <img src="img/udmi.jpg" alt="Logo UKM UDMI">
+      <p>Unit Kegiatan Mahasiswa UDMI</p>
+    </div>
+    <div class="card">
+      <img src="img/walet.jpg" alt="Logo UKM WALET">
+      <p>Unit Kegiatan Mahasiswa WALET</p>
+    </div>
+    <div class="card">
+      <img src="img/pmk.jpg" alt="Logo UKM PMK">
+      <p>Persekutuan Mahasiswa Kristen (PMK)</p>
+    </div>
+    <div class="card">
+      <img src="img/kst.jpg" alt="Logo UKM KST">
+      <p>Komunitas Seni dan Teater (KST)</p>
+    </div>
+    <div class="card">
+      <img src="img/csa.jpg" alt="Logo UKM CSA">
+      <p>Creative Student Association (CSA)</p>
+    </div>
+  </div>
+</section>
+
+  <footer>
+  <div class="footer-content">
+    <img src="img/logo.jpg" alt="Logo STMIK Mardira Indonesia" class="footer-logo">
+    <p>&copy; 2025 STMIK Mardira Indonesia</p>
+  </div>
+</footer>
+
+<script>
+  const hamburger = document.getElementById('hamburger');
+  const navLinks = document.getElementById('nav-links');
+
+  hamburger.addEventListener('click', () => {
+    navLinks.classList.toggle('show');
+  });
+</script>
+</body>
+</html>
